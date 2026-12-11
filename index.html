@@ -149,7 +149,6 @@ function daysLeft(){const now=new Date();let d=new Date(now.getFullYear(),0,4);i
 const S=[
  {type:'cover'},
  {q:'宝宝的预产期是什么时候？',opts:['12月25日','1月4日','1月14日','2月2日'],right:1,ans:()=>'1月4日<small>'+(daysLeft()===0?'就是今天！':'还有 '+daysLeft()+' 天见面')+'</small>',shape:textShape('1.4')},
- {q:'预产期和圣诞节相隔几天？',opts:['7 天','10 天','14 天','21 天'],right:1,ans:'10 天<small>过完圣诞节再数 10 天，就是预产期</small>',shape:treeShape},
  {q:'宝宝是男孩还是女孩？',opts:['男孩','女孩','还不知道'],right:2,ans:'目前还不知道<small>留一个惊喜到见面那天</small>',shape:textShape('？')},
  {q:'宝宝的名字是什么？',hint:'大家先喊出自己的猜测',ans:'天心',shape:textShape('天心'),big:true},
  {q:'“天心”这个名字是怎么来的？',opts:['长辈取的','梦中得知','翻字典翻到的','哥哥取的'],right:1,ans:'宝宝的名字是在梦中得知的。',shape:textShape('梦')},
@@ -162,7 +161,6 @@ const S=[
  {q:'猜一猜：天心出生时有多重？',hint:'每人报一个数，请主持人记下来',ans:'答案要等到见面那天<small>到时候看谁猜得最接近</small>',shape:textShape('？斤')},
  {type:'sides',q:'希望宝宝像爸爸还是像妈妈？',hint:'先猜，再点一下看它去哪边',items:[['头发',0],['消化系统',1],['牙齿',0],['血象',0],['抗 PUA 能力',1],['记忆力',0],['阳光有爱心',0]]},
  {type:'pray',q:'有哪些祷告事项？',items:['生产过程顺利，母子 / 女平安健康。','产后家人在爱中互相服侍，恩典中得胜。','不要遇到挑战就互相埋怨、激化矛盾。'],shape:textShape('恩典')},
- {q:'送给天心一句圣诞祝福',hint:'每人一句，说给还没见面的天心听',btn:'收下祝福',ans:'谢谢大家的祝福<small>爸爸妈妈会把这些话讲给天心听</small>',shape:starShape},
  {type:'end'}
 ];
 let idx=0,revealed=false,timer=[];
